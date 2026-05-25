@@ -15,7 +15,17 @@ Asegúrate de tener instalado Python 3 (preferiblemente `>=3.12`) y las bibliote
    cd APT-Tx-cli
    ```
 
-2. Instala las dependencias necesarias:
+2. Crea y activa un entorno virtual (`venv`) antes de proceder con la instalación para evitar conflictos globales:
+   ```bash
+   python3 -m venv venv
+
+   #Luego activa el entorno virtual con:
+   source venv/bin/activate  # En Linux/macOS
+   # o
+   .\venv\Scripts\activate   # En Windows
+   ```
+
+3. Instala las dependencias necesarias:
    ```bash
    pip install -r requirements.txt
    ```
