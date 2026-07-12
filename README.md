@@ -8,7 +8,7 @@ Diseñada especialmente para su ejecución en servidores sin entorno de escritor
 
 ## 🛠️ Instalación y Requisitos
 
-Asegúrate de tener instalado Python 3 (preferiblemente `>=3.12`) y las bibliotecas necesarias.
+Asegúrate de tener instalado [Python 3](https://www.python.org/downloads/) (preferiblemente `>=3.12`) y [GNU Radio Companion](https://wiki.gnuradio.org/index.php/InstallingGR).
 
 1. Navega a la carpeta del proyecto:
    ```bash
@@ -36,8 +36,8 @@ Asegúrate de tener instalado Python 3 (preferiblemente `>=3.12`) y las bibliote
 
 Esta CLI ofrece dos formas sumamente intuitivas y versátiles de trabajar:
 
-### 1. Asistente Interactivo Paso a Paso 🧙‍♂️
-Si ejecutas el script sin argumentos, o utilizando el flag `-i`/`--interactive`, se iniciará un intuitivo asistente por consola. Éste te guiará detalladamente en cada paso del proceso (descarga de imágenes, preprocesamiento, codificación APT, modulación AM a WAV y opciones de transmisión SDR) exactamente igual que la versión con GUI pero de forma 100% textual.
+### 1. Asistente Interactivo Paso a Paso 🧙‍♂️ (TUI)
+Si ejecutas el script sin argumentos, o utilizando el flag `-i`/`--interactive`, se iniciará un intuitivo asistente por consola (Interfaz de Usuario de Terminal, TUI). Éste te guiará detalladamente en cada paso del proceso (descarga de imágenes, preprocesamiento, codificación APT, modulación AM a WAV y opciones de transmisión SDR) exactamente igual que la [versión con GUI](https://tcasaniv.github.io/APT-Tx-web) pero de forma 100% textual.
 
 ```bash
 python3 src/main.py --interactive
